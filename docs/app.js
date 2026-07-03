@@ -29,11 +29,9 @@ const elements = {
   panels: [...document.querySelectorAll("[data-step-panel]")],
   indicators: [...document.querySelectorAll("[data-step-indicator]")],
   peopleList: document.querySelector("#people-list"),
-  personContinue: document.querySelector("#person-continue"),
   selectedPersonSummary: document.querySelector("#selected-person-summary"),
   teamStepTitle: document.querySelector("#team-step-title"),
   teamsList: document.querySelector("#teams-list"),
-  teamContinue: document.querySelector("#team-continue"),
   backButtons: [...document.querySelectorAll("[data-back-to]")],
   selectionSummary: document.querySelector("#selection-summary"),
   form: document.querySelector("#instruction-form"),
@@ -144,13 +142,15 @@ function renderPeople() {
 function selectPerson(personKey) {
   state.selectedPersonKey = personKey;
   state.selectedTeamCode = "*";
-  elements.personContinue.disabled = false;
 
   elements.peopleList.querySelectorAll(".person-option").forEach((button) => {
     const selected = button.dataset.personKey === personKey;
     button.classList.toggle("is-selected", selected);
     button.setAttribute("aria-checked", String(selected));
   });
+
+  renderTeams();
+  setStep(2);
 }
 
 function getActiveTeamCodes(personName) {
@@ -266,6 +266,9 @@ function selectTeam(teamCode) {
     button.classList.toggle("is-selected", selected);
     button.setAttribute("aria-checked", String(selected));
   });
+
+  renderInstructionStep();
+  setStep(3);
 }
 
 function renderInstructionStep() {
@@ -329,21 +332,12 @@ function resetForm() {
   state.selectedTeamCode = "*";
   elements.instruction.value = "";
   document.querySelector("#website").value = "";
-  elements.personContinue.disabled = true;
   updateInstructionState();
   renderPeople();
   setStep(1);
 }
 
 elements.retryLoad.addEventListener("click", loadData);
-elements.personContinue.addEventListener("click", () => {
-  renderTeams();
-  setStep(2);
-});
-elements.teamContinue.addEventListener("click", () => {
-  renderInstructionStep();
-  setStep(3);
-});
 elements.backButtons.forEach((button) => {
   button.addEventListener("click", () => setStep(Number(button.dataset.backTo)));
 });

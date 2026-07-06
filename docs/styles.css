@@ -147,6 +147,7 @@ button {
 }
 
 .person-option {
+  position: relative;
   display: grid;
   grid-template-columns: 52px minmax(0, 1fr) 20px;
   align-items: center;
@@ -155,6 +156,32 @@ button {
   padding: 9px;
   border-radius: var(--radius);
   text-align: left;
+}
+
+.person-option.is-unavailable {
+  overflow: hidden;
+  color: #6b7280;
+  cursor: not-allowed;
+  filter: grayscale(1);
+}
+
+.person-option.is-unavailable::after {
+  position: absolute;
+  z-index: 1;
+  display: grid;
+  content: "Sin equipos";
+  inset: 0;
+  place-items: center;
+  border-radius: inherit;
+  background: rgb(209 213 219 / 82%);
+  color: #374151;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+}
+
+.person-option.is-unavailable:hover {
+  background: transparent;
 }
 
 .person-option:hover,

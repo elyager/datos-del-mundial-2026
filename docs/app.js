@@ -18,6 +18,7 @@ const state = {
   teams: {},
   matches: [],
   currentMatches: [],
+  currentMatchesAvailable: false,
   selectedPersonKey: null,
   selectedTeamCode: "*",
 };
@@ -77,6 +78,7 @@ async function loadData() {
     state.teams = notificationData.teams ?? {};
     state.matches = notificationData.matches ?? [];
     state.currentMatches = currentData.matches ?? [];
+    state.currentMatchesAvailable = state.currentMatches.length > 0;
 
     renderPeople();
     setStep(1);
@@ -117,12 +119,16 @@ function renderPeople() {
   );
 
   for (const [personKey, person] of entries) {
+    const hasActiveTeams =
+      !state.currentMatchesAvailable || getActiveTeamCodes(person.name).length > 0;
     const button = document.createElement("button");
     button.type = "button";
-    button.className = "person-option";
+    button.className = `person-option${hasActiveTeams ? "" : " is-unavailable"}`;
     button.dataset.personKey = personKey;
+    button.disabled = !hasActiveTeams;
     button.setAttribute("role", "radio");
     button.setAttribute("aria-checked", "false");
+    if (!hasActiveTeams) button.title = "Sin selecciones activas";
 
     const image = document.createElement("img");
     image.src = person.imageUrl;

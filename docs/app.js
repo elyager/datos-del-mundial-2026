@@ -179,6 +179,7 @@ function getActiveTeamCodes(personName) {
     );
     if (!decisiveScore) continue;
 
+    teamCodes.filter(Boolean).forEach((code) => activeTeamCodes.delete(code));
     const winnerIndex = decisiveScore[0] > decisiveScore[1] ? 0 : 1;
     if (teamCodes[winnerIndex]) activeTeamCodes.add(teamCodes[winnerIndex]);
   }

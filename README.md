@@ -152,7 +152,9 @@ Comportamiento:
 - Las imagenes usan `openai/gpt-image-2`: espera inicial de 60 segundos y consultas cada 20 segundos, hasta 30 veces. Replicate entrega JPEG (`image/jpeg`) para que WhatsApp acepte el archivo como imagen.
 - Los estados de imagen cuyo `wamid` no existe en la tabla salen por la rama falsa de `Image status matched?` con `statusMatched: false` y `statusDiagnosticReason`; esa rama no escribe filas incompletas.
 
-`Manual test settings` usa `2026-06-24T18:50:00.000Z`, que selecciona M011 y M012 simultaneamente. Por defecto descarga una imagen estatica y no escribe estado persistente. Cambiar `useStaticTestImage` a `false` para probar Replicate. La prueba manual todavia envia mensajes reales de WhatsApp.
+`Manual test settings` permite repetir cualquier partido sin depender del cron. Configurar `manualMatchId` con un ID como `M101`. `deliveryMode: "preview"` genera el texto y una imagen nueva sin llamar a WhatsApp; `deliveryMode: "send"` envia ambos cuando la ventana de 24 horas esta abierta. Si esta cerrada, guarda una solicitud de repeticion independiente, envia el template aprobado y reanuda ese partido despues de la siguiente respuesta. `persistState` controla si una repeticion enviada conserva estado final, `useStaticTestImage: false` usa Replicate y cada repeticion recibe un `alertKey` separado para no alterar la supresion de duplicados del cron.
+
+Los mensajes entrantes se guardan antes de reanudar una alerta. Un error posterior de WhatsApp no impide actualizar `last_inbound_at`, y las fechas guardadas mas de cinco minutos en el futuro se ignoran y pueden ser reemplazadas por el timestamp valido que envia Meta.
 
 Antes de activar, verificar credenciales, IDs de tablas, aprobacion del template y que no exista otro workflow de alertas activo.
 
@@ -197,6 +199,26 @@ El endpoint limita cada origen a veinte instrucciones por hora usando un hash SH
 El workflow de alertas v1.0.9 consulta este endpoint antes de construir la tarjeta. Para cada persona agrega primero las instrucciones con `team_code="*"` y despues las de la seleccion actual, conservando el orden de creacion. Si el endpoint no responde, la alerta continua sin instrucciones publicas.
 
 `people.json` y `notification-data.json.people` no guardan instrucciones personalizadas. La tabla de n8n es la unica fuente persistente.
+
+## Prompt general de las tarjetas
+
+El prompt completo de generacion se edita en la tabla de n8n `worldcup_image_prompt_config` (`nCX5u8MNqPAf6Dfb`). La fila activa usa `key="match_card_general"`; si hay mas de una, el workflow selecciona la que tenga el `updated_at` mas reciente.
+
+`prompt_template` debe incluir todos estos placeholders:
+
+```text
+{{person1Name}}
+{{person2Name}}
+{{team1}}
+{{team2}}
+{{venue}}
+{{location}}
+{{customInstructions}}
+```
+
+Para editar el prompt, cambiar `prompt_template`, conservar `active=true` y actualizar `updated_at`. El cambio se usa en la siguiente ejecucion, sin volver a importar el workflow. `{{customInstructions}}` es el unico punto donde se insertan las instrucciones visuales publicas.
+
+Si no existe una fila activa, el prompt esta vacio o falta cualquiera de los placeholders requeridos, `Build image request` usa la copia segura incluida en el workflow. El campo de diagnostico `promptTemplateSource` indica `n8n_data_table` o `embedded_fallback`.
 
 ## Resumen diario de partidos
 

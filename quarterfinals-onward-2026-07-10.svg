@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1672" height="941" viewBox="0 0 1672 941">
+  <defs><linearGradient id="accent" x1="0" x2="1"><stop stop-color="#29d9ff"/><stop offset=".5" stop-color="#ffe000"/><stop offset="1" stop-color="#ff4fb3"/></linearGradient><filter id="shadow"><feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#000" flood-opacity=".55"/></filter></defs>
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; fill: #f4f7fb; }
+    .title { font-size: 42px; font-weight: 900; letter-spacing: 2px; }
+    .subtitle { font-size: 16px; fill: #24e7ef; font-weight: 800; letter-spacing: 1.5px; }
+    .round { font-size: 19px; fill: #22e5ef; font-weight: 900; letter-spacing: 1px; }
+    .card { fill: #07131d; stroke: #dce6ef; stroke-width: 2; filter: url(#shadow); }
+    .meta { fill: #ffe000; font-size: 13px; font-weight: 900; letter-spacing: .5px; }
+    .divider { stroke: #52606d; stroke-width: 1; }
+    .team { font-size: 21px; font-weight: 900; fill: #ffe000; }
+    .owner { font-size: 15px; font-weight: 800; }
+    .vs { fill: #fff; font-size: 14px; font-weight: 900; }
+    .tbd { fill: #8d99a8; font-size: 17px; font-weight: 800; }
+    .connector { fill: none; stroke: #dce6ef; stroke-width: 3; stroke-linejoin: round; }
+    .final .card { stroke: #ffe000; stroke-width: 3; }
+    .footer { fill: #bbc6d2; font-size: 12px; letter-spacing: 1px; }
+  </style>
+  <rect width="1672" height="941" fill="#020c16"/>
+  <rect x="28" y="20" width="1616" height="6" rx="3" fill="url(#accent)"/>
+  <text class="title" text-anchor="middle" x="836" y="73">MUNDIAL 2026 — FASE FINAL</text>
+  <text class="subtitle" text-anchor="middle" x="836" y="103">CUARTOS DE FINAL EN ADELANTE • ACTUALIZADO 2026-07-10 22:08:16 UTC</text>
+  <text class="round" text-anchor="middle" x="193" y="151">CUARTOS DE FINAL</text>
+  <text class="round" text-anchor="middle" x="535" y="151">SEMIFINAL</text>
+  <text class="round" text-anchor="middle" x="836" y="280">FINAL</text>
+  <text class="round" text-anchor="middle" x="1137" y="151">SEMIFINAL</text>
+  <text class="round" text-anchor="middle" x="1479" y="151">CUARTOS DE FINAL</text>
+  <g>
+    <rect class="card" x="28" y="215" width="330" height="178" rx="12"/>
+    <text class="meta" x="46" y="242">M97 • FINAL • 2-0</text>
+    <line class="divider" x1="44" y1="257" x2="342" y2="257"/>
+    <text class="team" x="48" y="297">France</text><text class="owner" x="338" y="297" text-anchor="end">Nere</text><line x1="302" y1="305" x2="338" y2="305" stroke="#B86BFF" stroke-width="4" stroke-linecap="round"/>
+    <text class="vs" x="193" y="324" text-anchor="middle">VS</text>
+    <text class="team" x="48" y="360">Morocco</text><text class="owner" x="338" y="360" text-anchor="end">Noe</text><line x1="303" y1="368" x2="338" y2="368" stroke="#FFD93D" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g>
+    <rect class="card" x="28" y="505" width="330" height="178" rx="12"/>
+    <text class="meta" x="46" y="532">M98 • FINAL • 2-1</text>
+    <line class="divider" x1="44" y1="547" x2="342" y2="547"/>
+    <text class="team" x="48" y="587">Spain</text><text class="owner" x="338" y="587" text-anchor="end">Oto</text><line x1="303" y1="595" x2="338" y2="595" stroke="#F15BFF" stroke-width="4" stroke-linecap="round"/>
+    <text class="vs" x="193" y="614" text-anchor="middle">VS</text>
+    <text class="team" x="48" y="650">Belgium</text><text class="owner" x="338" y="650" text-anchor="end">Manuel</text><line x1="284" y1="658" x2="338" y2="658" stroke="#3DDB87" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g>
+    <rect class="card" x="1314" y="215" width="330" height="178" rx="12"/>
+    <text class="meta" x="1332" y="242">M99 • 07/11 • 14:00 UTC</text>
+    <line class="divider" x1="1330" y1="257" x2="1628" y2="257"/>
+    <text class="team" x="1334" y="297">Norway</text><text class="owner" x="1624" y="297" text-anchor="end">Nikito</text><line x1="1570" y1="305" x2="1624" y2="305" stroke="#2DE2C5" stroke-width="4" stroke-linecap="round"/>
+    <text class="vs" x="1479" y="324" text-anchor="middle">VS</text>
+    <text class="team" x="1334" y="360">England</text><text class="owner" x="1624" y="360" text-anchor="end">Nico</text><line x1="1588" y1="368" x2="1624" y2="368" stroke="#FF9F43" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g>
+    <rect class="card" x="1314" y="505" width="330" height="178" rx="12"/>
+    <text class="meta" x="1332" y="532">M100 • 07/11 • 18:00 UTC</text>
+    <line class="divider" x1="1330" y1="547" x2="1628" y2="547"/>
+    <text class="team" x="1334" y="587">Argentina</text><text class="owner" x="1624" y="587" text-anchor="end">Cotty</text><line x1="1579" y1="595" x2="1624" y2="595" stroke="#FF5C5C" stroke-width="4" stroke-linecap="round"/>
+    <text class="vs" x="1479" y="614" text-anchor="middle">VS</text>
+    <text class="team" x="1334" y="650">Switzerland</text><text class="owner" x="1624" y="650" text-anchor="end">Oswaldo</text><line x1="1561" y1="658" x2="1624" y2="658" stroke="#8C7CFF" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g>
+    <rect class="card" x="405" y="360" width="260" height="178" rx="12"/>
+    <text class="meta" x="423" y="387">M101 • SEMIFINAL • W97 vs W98</text>
+    <line class="divider" x1="421" y1="402" x2="649" y2="402"/>
+    <text class="team" x="425" y="442">France</text><text class="owner" x="645" y="442" text-anchor="end">Nere</text><line x1="609" y1="450" x2="645" y2="450" stroke="#B86BFF" stroke-width="4" stroke-linecap="round"/>
+    <text class="vs" x="535" y="469" text-anchor="middle">VS</text>
+    <text class="team" x="425" y="505">Spain</text><text class="owner" x="645" y="505" text-anchor="end">Oto</text><line x1="610" y1="513" x2="645" y2="513" stroke="#F15BFF" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g>
+    <rect class="card" x="1007" y="360" width="260" height="178" rx="12"/>
+    <text class="meta" x="1025" y="387">M102 • SEMIFINAL • W99 vs W100</text>
+    <line class="divider" x1="1023" y1="402" x2="1251" y2="402"/>
+    <text class="tbd" x="1027" y="442">POR DEFINIR</text>
+    <text class="vs" x="1137" y="469" text-anchor="middle">VS</text>
+    <text class="tbd" x="1027" y="505">POR DEFINIR</text>
+  </g>
+  <path class="connector" d="M 358 304 H 382 V 449 H 405"/>
+  <path class="connector" d="M 358 594 H 382 V 449 H 405"/>
+  <path class="connector" d="M 1314 304 H 1290 V 449 H 1267"/>
+  <path class="connector" d="M 1314 594 H 1290 V 449 H 1267"/>
+  <path class="connector" d="M 665 449 H 700 V 470 H 720"/>
+  <path class="connector" d="M 1007 449 H 972 V 470 H 952"/>
+  <g>
+    <rect class="card" x="720" y="345" width="232" height="178" rx="12"/>
+    <text class="meta" x="738" y="372">M104 • FINAL • W101 vs W102</text>
+    <line class="divider" x1="736" y1="387" x2="936" y2="387"/>
+    <text class="tbd" x="740" y="427">POR DEFINIR</text>
+    <text class="vs" x="836" y="454" text-anchor="middle">VS</text>
+    <text class="tbd" x="740" y="490">POR DEFINIR</text>
+  </g>
+  <text class="footer" text-anchor="middle" x="836" y="912">RUTAS: W97 + W98 → M101 • W99 + W100 → M102 • W101 + W102 → M104</text>
+</svg>

@@ -1,6 +1,6 @@
 {
   "name": "World Cup 2026 - Round of 32 bracket",
-  "asOf": "2026-06-30T04:49:36Z",
+  "asOf": "2026-07-10T22:08:16Z",
   "timezone": "America/Hermosillo",
   "backgroundColor": "#000000",
   "source": "https://raw.githubusercontent.com/openfootball/worldcup.json/master/2026/worldcup.json",
@@ -59,7 +59,7 @@
       "matchNumber": 77,
       "date": "2026-06-30",
       "time": "14:00",
-      "status": "scheduled",
+      "status": "final",
       "teams": [
         {
           "code": "FRA",
@@ -78,7 +78,10 @@
         "stadium": "MetLife Stadium",
         "location": "New York/New Jersey (East Rutherford)"
       },
-      "result": null,
+      "result": {
+        "score": "3-0",
+        "winner": "FRA"
+      },
       "bracket": {
         "side": "left",
         "position": 2,
@@ -160,7 +163,7 @@
       "matchNumber": 83,
       "date": "2026-07-02",
       "time": "16:00",
-      "status": "scheduled",
+      "status": "final",
       "teams": [
         {
           "code": "POR",
@@ -179,7 +182,10 @@
         "stadium": "BMO Field",
         "location": "Toronto"
       },
-      "result": null,
+      "result": {
+        "score": "2-1",
+        "winner": "POR"
+      },
       "bracket": {
         "side": "left",
         "position": 5,
@@ -191,7 +197,7 @@
       "matchNumber": 84,
       "date": "2026-07-02",
       "time": "12:00",
-      "status": "scheduled",
+      "status": "final",
       "teams": [
         {
           "code": "ESP",
@@ -210,7 +216,10 @@
         "stadium": "SoFi Stadium",
         "location": "Los Angeles (Inglewood)"
       },
-      "result": null,
+      "result": {
+        "score": "3-0",
+        "winner": "ESP"
+      },
       "bracket": {
         "side": "left",
         "position": 6,
@@ -222,7 +231,7 @@
       "matchNumber": 81,
       "date": "2026-07-01",
       "time": "17:00",
-      "status": "scheduled",
+      "status": "final",
       "teams": [
         {
           "code": "USA",
@@ -241,7 +250,10 @@
         "stadium": "Levi's Stadium",
         "location": "San Francisco Bay Area (Santa Clara)"
       },
-      "result": null,
+      "result": {
+        "score": "2-0",
+        "winner": "USA"
+      },
       "bracket": {
         "side": "left",
         "position": 7,
@@ -253,7 +265,7 @@
       "matchNumber": 82,
       "date": "2026-07-01",
       "time": "13:00",
-      "status": "scheduled",
+      "status": "final",
       "teams": [
         {
           "code": "BEL",
@@ -272,7 +284,11 @@
         "stadium": "Lumen Field",
         "location": "Seattle"
       },
-      "result": null,
+      "result": {
+        "score": "2-2",
+        "extraTime": "3-2",
+        "winner": "BEL"
+      },
       "bracket": {
         "side": "left",
         "position": 8,
@@ -318,7 +334,7 @@
       "matchNumber": 78,
       "date": "2026-06-30",
       "time": "10:00",
-      "status": "scheduled",
+      "status": "final",
       "teams": [
         {
           "code": "CIV",
@@ -337,7 +353,10 @@
         "stadium": "AT&T Stadium",
         "location": "Dallas (Arlington)"
       },
-      "result": null,
+      "result": {
+        "score": "1-2",
+        "winner": "NOR"
+      },
       "bracket": {
         "side": "right",
         "position": 2,
@@ -349,7 +368,7 @@
       "matchNumber": 79,
       "date": "2026-06-30",
       "time": "18:00",
-      "status": "scheduled",
+      "status": "final",
       "teams": [
         {
           "code": "MEX",
@@ -368,7 +387,10 @@
         "stadium": "Estadio Azteca",
         "location": "Mexico City"
       },
-      "result": null,
+      "result": {
+        "score": "2-0",
+        "winner": "MEX"
+      },
       "bracket": {
         "side": "right",
         "position": 3,
@@ -380,7 +402,7 @@
       "matchNumber": 80,
       "date": "2026-07-01",
       "time": "09:00",
-      "status": "scheduled",
+      "status": "final",
       "teams": [
         {
           "code": "ENG",
@@ -399,7 +421,10 @@
         "stadium": "Mercedes-Benz Stadium",
         "location": "Atlanta"
       },
-      "result": null,
+      "result": {
+        "score": "2-1",
+        "winner": "ENG"
+      },
       "bracket": {
         "side": "right",
         "position": 4,
@@ -411,7 +436,7 @@
       "matchNumber": 86,
       "date": "2026-07-03",
       "time": "15:00",
-      "status": "scheduled",
+      "status": "final",
       "teams": [
         {
           "code": "ARG",
@@ -430,7 +455,11 @@
         "stadium": "Hard Rock Stadium",
         "location": "Miami (Miami Gardens)"
       },
-      "result": null,
+      "result": {
+        "score": "1-1",
+        "extraTime": "3-2",
+        "winner": "ARG"
+      },
       "bracket": {
         "side": "right",
         "position": 5,
@@ -442,7 +471,7 @@
       "matchNumber": 88,
       "date": "2026-07-03",
       "time": "11:00",
-      "status": "scheduled",
+      "status": "final",
       "teams": [
         {
           "code": "AUS",
@@ -461,7 +490,12 @@
         "stadium": "AT&T Stadium",
         "location": "Dallas (Arlington)"
       },
-      "result": null,
+      "result": {
+        "score": "1-1",
+        "extraTime": "1-1",
+        "penalties": "2-4",
+        "winner": "EGY"
+      },
       "bracket": {
         "side": "right",
         "position": 6,
@@ -473,7 +507,7 @@
       "matchNumber": 85,
       "date": "2026-07-02",
       "time": "20:00",
-      "status": "scheduled",
+      "status": "final",
       "teams": [
         {
           "code": "SUI",
@@ -492,7 +526,10 @@
         "stadium": "BC Place",
         "location": "Vancouver"
       },
-      "result": null,
+      "result": {
+        "score": "2-0",
+        "winner": "SUI"
+      },
       "bracket": {
         "side": "right",
         "position": 7,
@@ -504,7 +541,7 @@
       "matchNumber": 87,
       "date": "2026-07-03",
       "time": "18:30",
-      "status": "scheduled",
+      "status": "final",
       "teams": [
         {
           "code": "COL",
@@ -523,13 +560,228 @@
         "stadium": "Arrowhead Stadium",
         "location": "Kansas City"
       },
-      "result": null,
+      "result": {
+        "score": "1-0",
+        "winner": "COL"
+      },
       "bracket": {
         "side": "right",
         "position": 8,
         "nextMatchNumber": 96,
         "nextMatchSlot": 2
       }
+    }
+  ],
+  "roundOf16": [
+    {
+      "matchNumber": 89,
+      "date": "2026-07-04",
+      "time": "14:00",
+      "status": "final",
+      "teams": [
+        { "code": "PAR", "name": "Paraguay", "player": "Noe", "playerColor": "#FFD93D" },
+        { "code": "FRA", "name": "France", "player": "Nere", "playerColor": "#B86BFF" }
+      ],
+      "venue": { "stadium": "Lincoln Financial Field", "location": "Philadelphia" },
+      "result": { "score": "0-1", "winner": "FRA" },
+      "bracket": { "side": "left", "position": 1, "nextMatchNumber": 97, "nextMatchSlot": 1 }
+    },
+    {
+      "matchNumber": 90,
+      "date": "2026-07-04",
+      "time": "10:00",
+      "status": "final",
+      "teams": [
+        { "code": "CAN", "name": "Canada", "player": "Oswaldo", "playerColor": "#8C7CFF" },
+        { "code": "MAR", "name": "Morocco", "player": "Noe", "playerColor": "#FFD93D" }
+      ],
+      "venue": { "stadium": "NRG Stadium", "location": "Houston" },
+      "result": { "score": "0-3", "winner": "MAR" },
+      "bracket": { "side": "left", "position": 2, "nextMatchNumber": 97, "nextMatchSlot": 2 }
+    },
+    {
+      "matchNumber": 93,
+      "date": "2026-07-06",
+      "time": "12:00",
+      "status": "final",
+      "teams": [
+        { "code": "POR", "name": "Portugal", "player": "Noe", "playerColor": "#FFD93D" },
+        { "code": "ESP", "name": "Spain", "player": "Oto", "playerColor": "#F15BFF" }
+      ],
+      "venue": { "stadium": "AT&T Stadium", "location": "Dallas (Arlington)" },
+      "result": { "score": "0-1", "winner": "ESP" },
+      "bracket": { "side": "left", "position": 3, "nextMatchNumber": 98, "nextMatchSlot": 1 }
+    },
+    {
+      "matchNumber": 94,
+      "date": "2026-07-06",
+      "time": "17:00",
+      "status": "final",
+      "teams": [
+        { "code": "USA", "name": "USA", "player": "Yager", "playerColor": "#B8F34A" },
+        { "code": "BEL", "name": "Belgium", "player": "Manuel", "playerColor": "#3DDB87" }
+      ],
+      "venue": { "stadium": "Lumen Field", "location": "Seattle" },
+      "result": { "score": "1-4", "winner": "BEL" },
+      "bracket": { "side": "left", "position": 4, "nextMatchNumber": 98, "nextMatchSlot": 2 }
+    },
+    {
+      "matchNumber": 91,
+      "date": "2026-07-05",
+      "time": "13:00",
+      "status": "final",
+      "teams": [
+        { "code": "BRA", "name": "Brazil", "player": "Nikito", "playerColor": "#2DE2C5" },
+        { "code": "NOR", "name": "Norway", "player": "Nikito", "playerColor": "#2DE2C5" }
+      ],
+      "venue": { "stadium": "MetLife Stadium", "location": "New York/New Jersey (East Rutherford)" },
+      "result": { "score": "1-2", "winner": "NOR" },
+      "bracket": { "side": "right", "position": 1, "nextMatchNumber": 99, "nextMatchSlot": 1 }
+    },
+    {
+      "matchNumber": 92,
+      "date": "2026-07-05",
+      "time": "17:00",
+      "status": "final",
+      "teams": [
+        { "code": "MEX", "name": "Mexico", "player": "Nikol", "playerColor": "#FF5FA2" },
+        { "code": "ENG", "name": "England", "player": "Nico", "playerColor": "#FF9F43" }
+      ],
+      "venue": { "stadium": "Estadio Azteca", "location": "Mexico City" },
+      "result": { "score": "2-3", "winner": "ENG" },
+      "bracket": { "side": "right", "position": 2, "nextMatchNumber": 99, "nextMatchSlot": 2 }
+    },
+    {
+      "matchNumber": 95,
+      "date": "2026-07-07",
+      "time": "09:00",
+      "status": "final",
+      "teams": [
+        { "code": "ARG", "name": "Argentina", "player": "Cotty", "playerColor": "#FF5C5C" },
+        { "code": "EGY", "name": "Egypt", "player": "Vero", "playerColor": "#32C5FF" }
+      ],
+      "venue": { "stadium": "Mercedes-Benz Stadium", "location": "Atlanta" },
+      "result": { "score": "3-2", "winner": "ARG" },
+      "bracket": { "side": "right", "position": 3, "nextMatchNumber": 100, "nextMatchSlot": 1 }
+    },
+    {
+      "matchNumber": 96,
+      "date": "2026-07-07",
+      "time": "13:00",
+      "status": "final",
+      "teams": [
+        { "code": "SUI", "name": "Switzerland", "player": "Oswaldo", "playerColor": "#8C7CFF" },
+        { "code": "COL", "name": "Colombia", "player": "Oto", "playerColor": "#F15BFF" }
+      ],
+      "venue": { "stadium": "BC Place", "location": "Vancouver" },
+      "result": { "score": "0-0", "extraTime": "0-0", "penalties": "4-3", "winner": "SUI" },
+      "bracket": { "side": "right", "position": 4, "nextMatchNumber": 100, "nextMatchSlot": 2 }
+    }
+  ],
+  "quarterfinals": [
+    {
+      "matchNumber": 97,
+      "date": "2026-07-09",
+      "time": "13:00",
+      "status": "final",
+      "teams": [
+        { "code": "FRA", "name": "France", "player": "Nere", "playerColor": "#B86BFF" },
+        { "code": "MAR", "name": "Morocco", "player": "Noe", "playerColor": "#FFD93D" }
+      ],
+      "venue": { "stadium": "Gillette Stadium", "location": "Boston (Foxborough)" },
+      "result": { "score": "2-0", "winner": "FRA" },
+      "bracket": { "side": "left", "position": 1, "nextMatchNumber": 101, "nextMatchSlot": 1 }
+    },
+    {
+      "matchNumber": 98,
+      "date": "2026-07-10",
+      "time": "12:00",
+      "status": "final",
+      "teams": [
+        { "code": "ESP", "name": "Spain", "player": "Oto", "playerColor": "#F15BFF" },
+        { "code": "BEL", "name": "Belgium", "player": "Manuel", "playerColor": "#3DDB87" }
+      ],
+      "venue": { "stadium": "SoFi Stadium", "location": "Los Angeles (Inglewood)" },
+      "result": { "score": "2-1", "winner": "ESP" },
+      "bracket": { "side": "left", "position": 2, "nextMatchNumber": 101, "nextMatchSlot": 2 }
+    },
+    {
+      "matchNumber": 99,
+      "date": "2026-07-11",
+      "time": "14:00",
+      "status": "scheduled",
+      "teams": [
+        { "code": "NOR", "name": "Norway", "player": "Nikito", "playerColor": "#2DE2C5" },
+        { "code": "ENG", "name": "England", "player": "Nico", "playerColor": "#FF9F43" }
+      ],
+      "venue": { "stadium": "Hard Rock Stadium", "location": "Miami (Miami Gardens)" },
+      "result": null,
+      "bracket": { "side": "right", "position": 1, "nextMatchNumber": 102, "nextMatchSlot": 1 }
+    },
+    {
+      "matchNumber": 100,
+      "date": "2026-07-11",
+      "time": "18:00",
+      "status": "scheduled",
+      "teams": [
+        { "code": "ARG", "name": "Argentina", "player": "Cotty", "playerColor": "#FF5C5C" },
+        { "code": "SUI", "name": "Switzerland", "player": "Oswaldo", "playerColor": "#8C7CFF" }
+      ],
+      "venue": { "stadium": "Arrowhead Stadium", "location": "Kansas City" },
+      "result": null,
+      "bracket": { "side": "right", "position": 2, "nextMatchNumber": 102, "nextMatchSlot": 2 },
+      "sourceSlots": ["W95", "W96"]
+    }
+  ],
+  "semifinals": [
+    {
+      "matchNumber": 101,
+      "date": "2026-07-14",
+      "time": "12:00",
+      "status": "scheduled",
+      "teams": [
+        { "code": "FRA", "name": "France", "player": "Nere", "playerColor": "#B86BFF" },
+        { "code": "ESP", "name": "Spain", "player": "Oto", "playerColor": "#F15BFF" }
+      ],
+      "venue": { "stadium": "AT&T Stadium", "location": "Dallas (Arlington)" },
+      "result": null,
+      "bracket": { "side": "center", "position": 1, "nextMatchNumber": 104, "nextMatchSlot": 1 },
+      "sourceSlots": ["W97", "W98"]
+    },
+    {
+      "matchNumber": 102,
+      "date": "2026-07-15",
+      "time": "12:00",
+      "status": "scheduled",
+      "teams": [null, null],
+      "venue": { "stadium": "Mercedes-Benz Stadium", "location": "Atlanta" },
+      "result": null,
+      "bracket": { "side": "center", "position": 2, "nextMatchNumber": 104, "nextMatchSlot": 2 },
+      "sourceSlots": ["W99", "W100"]
+    }
+  ],
+  "finals": [
+    {
+      "matchNumber": 103,
+      "date": "2026-07-18",
+      "time": "14:00",
+      "status": "scheduled",
+      "teams": [null, null],
+      "venue": { "stadium": "Hard Rock Stadium", "location": "Miami (Miami Gardens)" },
+      "result": null,
+      "bracket": { "round": "thirdPlace", "position": 1 },
+      "sourceSlots": ["L101", "L102"]
+    },
+    {
+      "matchNumber": 104,
+      "date": "2026-07-19",
+      "time": "12:00",
+      "status": "scheduled",
+      "teams": [null, null],
+      "venue": { "stadium": "MetLife Stadium", "location": "New York/New Jersey (East Rutherford)" },
+      "result": null,
+      "bracket": { "round": "final", "position": 1 },
+      "sourceSlots": ["W101", "W102"]
     }
   ]
 }

@@ -131,7 +131,11 @@ function renderPeople() {
     if (!hasActiveTeams) button.title = "Sin selecciones activas";
 
     const image = document.createElement("img");
-    image.src = person.imageUrl;
+    image.src = `./avatars/${encodeURIComponent(personKey)}.webp`;
+    image.onerror = () => {
+      if (image.src !== person.imageUrl) image.src = person.imageUrl;
+    };
+    image.decoding = "async";
     image.alt = "";
     image.width = 52;
     image.height = 52;
@@ -203,7 +207,13 @@ function renderTeams() {
 
   elements.selectedPersonSummary.replaceChildren();
   const image = document.createElement("img");
-  image.src = person.imageUrl;
+  image.src = `./avatars/${encodeURIComponent(state.selectedPersonKey)}.webp`;
+  image.onerror = () => {
+    if (image.src !== person.imageUrl) image.src = person.imageUrl;
+  };
+  image.decoding = "async";
+  image.width = 40;
+  image.height = 40;
   image.alt = "";
   const name = document.createElement("span");
   name.textContent = person.name;
